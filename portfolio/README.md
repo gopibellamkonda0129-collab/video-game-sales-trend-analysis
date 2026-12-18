@@ -7,7 +7,7 @@ Exploratory analysis of global video game sales (VGChartz/Kaggle dataset) by yea
 How have video game sales trends evolved by genre/platform/publisher/region, and can metadata predict hit titles?
 
 ## Dataset
-- `archive (8)/vgsales.csv` (16,598 rows; 16,327 after dropping missing Year)
+- `vgsales.csv` (16,598 rows; 16,327 after dropping missing Year). Local copy used during execution; raw data not committed to GitHub.
 - Columns: Rank, Name, Platform, Year, Genre, Publisher, NA/EU/JP/Other/Global_Sales
 - Source noted: Kaggle gregorut/videogamesales (VGChartz scrape)
 
@@ -37,5 +37,5 @@ jupyter nbconvert --to notebook --execute video_game_sales_analysis.ipynb --outp
 - Hit threshold arbitrary.
 
 ## Authorship / attribution
-- Original folder: `Ak`. Original proposal materials were present in the folder; portfolio code/documentation was prepared by Gopi Bellamkonda.
+- Original proposal/report materials were present locally; portfolio code/documentation was prepared by Gopi Bellamkonda.
 - Author: **Gopi Bellamkonda**. See `CONTRIBUTION_STATEMENT.md`.
