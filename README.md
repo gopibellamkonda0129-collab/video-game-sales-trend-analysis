@@ -1,34 +1,41 @@
 # Video Game Sales Trend Analysis
 
-EDA and baseline ML on global video game sales (VGChartz) to identify hit-title patterns.
+**Gopi Bellamkonda** · Academic data science portfolio project
 
-## Problem
-Analyze global video game sales patterns and test whether a simple baseline model can flag hit titles (global sales >= 1M units).
+Exploratory analysis and baseline classification of global video game sales to identify patterns associated with hit titles.
+
+## Overview
+
+This project cleans the VGChartz sales dataset, examines sales by year, region, genre, platform, and publisher, and tests whether a simple model can flag titles with global sales of at least one million units.
 
 ## Approach
-Cleaned VGChartz sales data, performed EDA by year/region/genre/platform/publisher, and trained baseline vs Logistic Regression vs Random Forest classifiers on an engineered hit label.
 
-## Results (from executed run)
-| Model | Accuracy | Precision | Recall | F1 | ROC_AUC |
-| --- | --- | --- | --- | --- | --- |
+- Cleaned and validated the sales table and engineered a hit-title label.
+- Compared a majority-class baseline with Logistic Regression and Random Forest classifiers.
+- Reported precision, recall, F1, and ROC-AUC because the hit label is imbalanced.
+
+## Key results
+
+| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---|---|---|---|---|
 | Logistic Regression | 0.7131 | 0.2625 | 0.7015 | 0.3820 | 0.7922 |
 | Random Forest | 0.7714 | 0.2868 | 0.5437 | 0.3755 | 0.7850 |
 | Baseline (most frequent) | 0.8736 | 0.0000 | 0.0000 | 0.0000 | 0.5000 |
 
-> Metrics are from the executed notebook run saved in `portfolio/reports/model_metrics.csv`. See the executed notebook for full outputs.
+Metrics are reproduced from `portfolio/reports/model_metrics.csv`; full outputs are in the executed notebook.
 
-## Repository structure
-- `portfolio/` — reproducible project package
-  - `notebooks/video_game_sales_analysis.ipynb` — source notebook
-  - `notebooks/video_game_sales_analysis.executed.ipynb` — executed notebook with outputs
-  - `reports/` — metrics, summaries, and figures
-  - `docs/` — methodology, results, limitations, references, data dictionary
-  - `README.md` — detailed portfolio documentation
-  - `CONTRIBUTION_STATEMENT.md` — authorship statement
-- `README.md` — this file
-- `LICENSE` — MIT license
+## Repository layout
 
-## How to run
+- `README.md` — project overview and reproduction steps
+- `.gitignore` — excludes local raw data, notes, and generated files
+- `portfolio/` — complete reproducible project package
+  - `notebooks/` — source and executed notebooks
+  - `docs/` — methodology, results, limitations, and references
+  - `reports/` — metrics, figures, and run summary
+  - `requirements.txt` — pinned analysis dependencies
+
+## Reproduce
+
 ```bash
 pip install -r portfolio/requirements.txt
 cd portfolio/notebooks
@@ -36,11 +43,13 @@ jupyter nbconvert --to notebook --execute video_game_sales_analysis.ipynb --outp
 ```
 
 ## Data
-Kaggle VGChartz scrape (`gregorut/videogamesales`), local file `archive (8)/vgsales.csv` (16,598 rows; 16,327 after dropping missing Year). Dataset not redistributed in GitHub history; see portfolio README for source.
 
-## Notes / limitations
-- This is an academic/portfolio project; see `portfolio/docs/limitations.md` for full limitations.
-- Original local working materials were kept locally but are excluded from GitHub to keep the repo clean.
+Kaggle VGChartz video game sales dataset. The raw CSV is retained locally and is not present in the current committed tree.
+
+## Notes
+
+Post-2016 coverage is sparse, and recall-focused hit detection should be interpreted in that context. Original local working materials are preserved outside Git; the committed tree is intentionally limited to documentation and reproducible code.
 
 ## Author
+
 **Gopi Bellamkonda**
