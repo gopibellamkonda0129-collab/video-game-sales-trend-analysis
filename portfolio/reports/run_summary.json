@@ -1,0 +1,38 @@
+{
+  "rows": 16327,
+  "cols": 11,
+  "year_min": 1980,
+  "year_max": 2020,
+  "publishers": 576,
+  "platforms": 31,
+  "genres": 12,
+  "hit_rate": 0.1263274200478792,
+  "model_results": [
+    {
+      "Model": "Baseline (most frequent)",
+      "Accuracy": 0.8735808530223995,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.5
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.7131021785823872,
+      "Precision": 0.26248864668483196,
+      "Recall": 0.7014563106796117,
+      "F1": 0.38202247191011235,
+      "ROC_AUC": 0.7921577303310247
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.7714022706351642,
+      "Precision": 0.28681177976952626,
+      "Recall": 0.5436893203883495,
+      "F1": 0.3755238893545683,
+      "ROC_AUC": 0.7849861547327966
+    }
+  ],
+  "top_genre": "Action",
+  "top_platform": "PS2"
+}
